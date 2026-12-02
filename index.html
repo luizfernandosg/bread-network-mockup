@@ -1,12 +1,12 @@
 <!doctype html>
 <!-- PROTOTYPE, throwaway. Question: what could "opening Bread's work to its network" look like, built from what Bread already does?
-     Mock-up by Luiz Fernando for the 2 Nov 2026 governance call. Not a Bread Cooperative page. ?variant=docs|page|board -->
+     Mock-up by Luiz Fernando for the 2 Nov 2026 governance call, updated 2 Dec 2026. Not a Bread Cooperative page. ?variant=docs|page|board -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Proposal: opening Bread's work to its network (2 Nov 2026)</title>
+<title>Proposal: opening Bread's work to its network (2 Nov 2026, updated 2 Dec)</title>
 <style>
 
 
@@ -36,7 +36,7 @@ h1,h2,h3{font-family:ui-sans-serif,system-ui,sans-serif;margin:0}
 
 /* docs */
 .dh{display:flex;align-items:center;gap:12px;padding:14px 24px;background:var(--paper);border-bottom:1px solid var(--paper2)}
-.dh svg{width:32px;height:32px;flex:none}.dh strong{font-size:20px}
+.dh strong{font-size:20px}
 .dgrid{display:grid;grid-template-columns:270px minmax(0,1fr);min-height:80vh}
 .side{background:var(--paper1);padding:22px 18px;font-size:15px}
 .side ul{list-style:none;margin:2px 0 8px;padding:0 0 0 14px}.side>ul{padding:0}
@@ -54,7 +54,7 @@ h1,h2,h3{font-family:ui-sans-serif,system-ui,sans-serif;margin:0}
 .hero{background:var(--ink);color:var(--paper);padding:52px 64px 60px;position:relative;overflow:hidden}
 .hero:before{content:"";position:absolute;inset:0;opacity:.2;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.8'/%3E%3C/svg%3E")}
 .hero>*{position:relative}
-.hero svg{width:34px;height:34px}
+.wm{display:inline-block;font:900 22px/1 ui-sans-serif,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#ffc080}
 .hero h1{font-size:clamp(50px,9.2vw,124px);font-weight:900;line-height:.86;letter-spacing:-.02em;text-transform:uppercase;margin:22px 0 28px}
 .hero p{font-size:clamp(22px,3vw,38px);line-height:1.15;max-width:760px;margin:0 0 30px}
 .cta{display:flex;gap:18px;flex-wrap:wrap}
@@ -94,12 +94,12 @@ h1,h2,h3{font-family:ui-sans-serif,system-ui,sans-serif;margin:0}
 </style>
 </head>
 <body>
-<div class="mock"><span><b>MOCK-UP</b> Not a Bread Cooperative page, and nothing here has been decided. Idea by Luiz Fernando for the 2 Nov governance call. Neutral copy: Bread's own logo and typefaces are not reproduced here.</span>
+<div class="mock"><span><b>MOCK-UP</b> Not a Bread Cooperative page, and nothing here has been decided. Idea by Luiz Fernando for the 2 Nov governance call, updated 2 Dec. Neutral copy: Bread's own logo and typefaces are not reproduced here.</span>
  <span><span class="tag real">Real today</span> <span class="tag work">In the works</span> <span class="tag prop">Proposed</span></span></div>
 
 <!-- VARIANT A: docs -->
 <section class="variant" id="docs">
- <header class="dh"><span aria-hidden="true" style="display:inline-block;width:24px;height:24px;border:2px solid currentColor;border-radius:2px;opacity:.45"></span><strong>Bread Docs</strong></header>
+ <header class="dh"><strong>Bread Docs</strong></header>
  <div class="dgrid">
   <nav class="side" aria-label="Docs sections, as a picture">
    <ul><li class="h">Our Manifesto</li><li class="h">Bread Cooperative</li>
@@ -130,23 +130,23 @@ h1,h2,h3{font-family:ui-sans-serif,system-ui,sans-serif;margin:0}
    <hr>
    <h2>This is already moving</h2>
    <ul class="ev" id="ev-docs"></ul>
-   <p class="src">"Real today" text is from <a href="https://docs.bread.coop/get-involved/">docs.bread.coop/get-involved</a>, shortened. Read 30 Oct 2026.</p>
+   <p class="src">"Real today" text is from <a href="https://docs.bread.coop/get-involved/">docs.bread.coop/get-involved</a>, shortened. Read 30 Oct 2026; re-checked 2 Dec 2026, unchanged.</p>
   </main>
  </div>
 </section>
 
 <!-- VARIANT B: bread.coop page -->
 <section class="variant" id="page">
- <div class="hero"><span aria-hidden="true" style="display:inline-block;width:24px;height:24px;border:2px solid currentColor;border-radius:2px;opacity:.45"></span>
+ <div class="hero"><span class="wm">Bread</span>
   <h1>To go far, together.</h1>
   <p>Bread's network is much wider than its core team. This is how it could keep organizing, even as funding shrinks.</p>
   <div class="cta"><a class="lift" href="#ways">Ways in</a><a class="lift alt" href="#moving">What's already moving</a></div>
  </div>
  <div class="sec" id="moving">
   <h2>The work is already happening</h2>
-  <p class="lede">Across Bread's public repositories since 1 October. <span class="tag real">Real today</span></p>
-  <div class="stats"><div><strong>253</strong>commits</div><div><strong>56</strong>pull requests merged</div><div><strong>12</strong>repositories</div><div><strong>~9</strong>people, plus Bread's agent</div></div>
-  <p class="src" style="margin:0 0 30px">Default branches of public repos only, read from GitHub on 30 Oct 2026. Automated commits by GitHub Actions are in the total; it doesn't show who is paid.</p>
+  <p class="lede">Across Bread's public repositories, 1 October to 2 December. <span class="tag real">Real today</span></p>
+  <div class="stats"><div><strong>592</strong>commits</div><div><strong>223</strong>pull requests merged</div><div><strong>25</strong>repositories</div><div><strong>~13</strong>people, plus AI agents</div></div>
+  <p class="src" style="margin:0 0 30px">Default branches of public repos only, read from GitHub on 2 Dec 2026 (the first version, read 30 Oct, counted 253 commits and 56 merged pull requests for October). 18 commits from the 1–5 Nov security incident Bread reported on 6 Nov are left out. Automated commits by GitHub Actions are in the total; it doesn't show who is paid.</p>
   <ul class="feed" id="feed"></ul>
  </div>
  <div class="sec alt">
@@ -162,7 +162,7 @@ h1,h2,h3{font-family:ui-sans-serif,system-ui,sans-serif;margin:0}
    <div class="card"><span><span class="tag real">Real today</span></span><h3>Member projects</h3>Organisations with a treasury seat and a share of the yield, accepted by unanimous vote.<a class="src" href="https://docs.bread.coop/get-involved/member-projects/eligibility/">Eligibility</a></div>
    <div class="card proposed"><span><span class="tag prop">Proposed</span></span><h3>Membership at large</h3>An affordable way to belong without being on the path to the core team. Cost and say to be shaped together.</div>
    <div class="card proposed"><span><span class="tag prop">Proposed</span></span><h3>A wider or open call</h3>A regular moment when the network can join the conversation.</div>
-   <div class="card proposed"><span><span class="tag prop">Proposed</span></span><h3>A shared space for ideas</h3>Where ideas are visible before they become proposals, next to the ways to fund them.</div>
+   <div class="card proposed"><span><span class="tag prop">Proposed</span></span><h3>A shared space for ideas</h3>bread.coop already takes ideas through a form. This would make them visible before they become proposals, next to the ways to fund them.</div>
    <div class="card proposed"><span><span class="tag prop">Proposed</span></span><h3>Community-run events</h3>Online and local, hosted by people in the network.</div>
   </div>
  </div>
@@ -172,7 +172,7 @@ h1,h2,h3{font-family:ui-sans-serif,system-ui,sans-serif;margin:0}
 <!-- VARIANT C: board -->
 <section class="variant" id="board">
  <div class="bh"><h1>The network board</h1>
-  <p>One page showing what's open, what's being imagined, and what could fund it. <span class="tag prop">Proposed</span> as a format. The items in it are real, as of 30 Oct 2026.</p></div>
+  <p>One page showing what's open, what's being imagined, and what could fund it. <span class="tag prop">Proposed</span> as a format. The items in it are real: first read 30 Oct 2026, re-checked 2 Dec 2026.</p></div>
  <div class="cols">
   <div class="col"><h2>Open to pick up</h2><p>Open issues in Bread's public repos.</p><div id="c-open"></div></div>
   <div class="col"><h2>Being imagined</h2><p>Raised on the 5 Oct governance call. None is a commitment.</p><div id="c-ideas"></div></div>
@@ -188,20 +188,23 @@ h1,h2,h3{font-family:ui-sans-serif,system-ui,sans-serif;margin:0}
 const G="https://github.com/BreadchainCoop/";
 const evidence=[
  ["An opt-in membership track","Ron's proposal: \"Not every contributor wants to become a co-op member\", so the path runs only for those who ask. It leads to co-op membership and signing, so it isn't the same as membership at large.","labor.fun #30, open, updated 21 May",G+"labor.fun/issues/30","work"],
- ["Community / Contributor / Core tiers","Gilberto's design for tiered access: new people get a sponsor and a welcome, without being given every key. A draft of the first step exists (PR #204).","labor.fun #205, open, updated 19 Aug",G+"labor.fun/issues/205","work"],
+ ["Community / Contributor / Core tiers","Gilberto's design for tiered access: new people get a sponsor and a welcome, without being given every key.","labor.fun #205, open, updated 19 Aug",G+"labor.fun/issues/205","work"],
  ["A community and onboarding revamp","An epic for taking a new person from \"interested\" to \"set-up contributor\".","labor.fun #201, open, updated 16 Aug",G+"labor.fun/issues/201","work"],
  ["Get Involved as its own section","The docs now have a Get Involved section, with paid or volunteer contribution and no gate to start.","bread-docs, 13 Oct","https://docs.bread.coop/get-involved/"],
  ["A curated list of open issues","A slideshow of contributor projects of 2–3 weeks each.","open-issues, Feb 2026","https://breadchaincoop.github.io/open-issues/"],
+ ["A door for ideas","bread.coop's menu now asks: \"I have a post-capitalist idea… Have a better idea? Share it.\", with a form to send one.","bread.coop, seen 2 Dec","https://bread.coop/"],
  ["A pool for community proposals","BREAD holders can create and back proposals in the Community Initiatives Pool on Gardens.","Bread Garden docs","https://docs.bread.coop/cooperative/governance/bread-garden/"],
  ["A weekly community call","Every Wednesday in Discord, as a step in how to get started.","How to Get Started","https://docs.bread.coop/get-involved/contributors/how-to-get-started/"]
 ];
 const feed=[
- ["30 Oct","Mettodo filed four issues on crowdstake.fun after trying it",G+"crowdstake.fun/issues"],
- ["29 Oct","Olaleye-Blessing got Stacks running as a Nimiq Pay mini app",G+"app-stacks"],
- ["29 Oct","RasenGUY and diterra-code deployed a Stellar escrow to testnet",G+"stellar-stablecoin-onramp-bot"],
- ["28 Oct","diterra-code added a landing page for the Curaçao on-ramp",G+"curacao-crypto-onramp-bot"],
- ["20 Oct","tbsoc added a \"How does it work?\" video to the Solidarity Fund page",G+"crowdstaking-v2"],
- ["19 Oct","diterra-code swapped real community photos into the fund's hero",G+"crowdstaking-v2"]
+ ["2 Dec","tbsoc moved the Solidarity Fund to a new Markee sign, changeable from the app",G+"crowdstaking-v2/pull/463"],
+ ["30 Nov","rathermercurial rebuilt bread.coop's Services page around real services",G+"breadcoop-landing"],
+ ["27 Nov","The Crypto Commons Association was archived as a member project in the docs",G+"bread-docs/pull/67"],
+ ["26 Nov","The docs gained an Updates section, imported from Bread's Paragraph blog",G+"bread-docs/pull/64"],
+ ["25 Nov","The docs were redesigned to match the Bread Design System",G+"bread-docs/pull/61"],
+ ["18 Nov","kevpay fixed the La Caisse page: \"Pay for Brussels\", partners decide who gets a card",G+"bread-docs/pull/59"],
+ ["14 Nov","Olaleye-Blessing added automatic deposits and claims to savings circles on NEAR",G+"saving-circles-near/pull/27"],
+ ["30 Oct","Mettodo filed four issues on crowdstake.fun after trying it",G+"crowdstake.fun/issues"]
 ];
 const open=[
  ["Community user testing for Stacks","Marked good first issue. Its June launch date has passed, so it needs a refresh.","saving-circles #174",G+"saving-circles/issues/174"],
@@ -219,6 +222,8 @@ const ideas=[
 const fund=[
  ["Community Initiatives Pool","Conviction voting with BREAD, for community-led proposals and micro-grants.","Bread Garden docs","https://docs.bread.coop/cooperative/governance/bread-garden/"],
  ["Shared Treasury","Signers and members of individual projects can make proposals to it.","shared-treasury.md",G+"bread-docs/blob/main/src/content/projects/shared-treasury.md"],
+ ["The Solidarity Fund's Markee sign","Anyone can pay to change the message on the fund's page, and the money goes to the fund. Moved to a new sign on 2 Dec so it can qualify for Markee's program with 1Hive.","crowdstaking-v2 #463",G+"crowdstaking-v2/pull/463","work"],
+ ["Bread's services","Bread now offers its build work as services: a discovery sprint, a project build, or an ongoing team.","bread.coop/services","https://bread.coop/services"],
  ["Pastry","Community-matched funding for projects stranded by Artizen. A showcase: everything in it is simulated.","tbsoc.github.io/pastry","https://tbsoc.github.io/pastry/"]
 ];
 const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");

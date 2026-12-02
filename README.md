@@ -1,6 +1,6 @@
 # Opening Bread's work to its network — a mock-up
 
-A proposal, in pictures, for the Monthly Breadchain Governance call on 2 November 2026.
+A proposal, in pictures, for the Monthly Breadchain Governance call on 2 November 2026. Updated 2 December 2026: re-read at the source, the counts and recent activity refreshed, the placeholder logo box replaced by a text wordmark.
 
 **Opening [Bread Cooperative](https://bread.coop)'s structure to the network around it** — the member
 projects (including those rotating out of the fund), people in the Discord and at events, and BREAD
@@ -26,7 +26,7 @@ always visible which parts exist and which are wishes.
 
 - "Real today" wording is from [docs.bread.coop/get-involved](https://docs.bread.coop/get-involved/), shortened.
 - Repository activity (commits, merged pull requests, repositories, people) is from the default branches
-  of Bread's public repositories on GitHub, **read 30 October 2026**. Automated commits by GitHub Actions
+  of Bread's public repositories on GitHub, **read 2 December 2026** (first read 30 October 2026). Automated commits by GitHub Actions
   are included in the total; it does not show who is paid.
 - Open issues, community initiatives and plans are quoted from Bread's public repos and docs, with links.
 - The four "being imagined" items are from the 5 October 2026 governance call. None is a commitment.
@@ -34,7 +34,7 @@ always visible which parts exist and which are wishes.
 ## What is not in it
 
 Bread Cooperative's logo and typefaces are not reproduced anywhere in this copy. Both were used while
-drafting it privately; this published version uses a neutral mark and a system font stack instead. The
+drafting it privately; this published version uses a plain text wordmark and a system font stack instead. The
 page belongs to no one but me, and it does not represent Bread Cooperative.
 
 ## Licence
